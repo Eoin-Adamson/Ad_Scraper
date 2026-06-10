@@ -1,0 +1,5 @@
+.env
+ad_images/
+ad_data/
+__pycache__/
+*.pyc
